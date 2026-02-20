@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEP | SIGED</title>
+    <link href="https://framework-gb.cdn.gob.mx/gm/v3/assets/styles/main.css" rel="stylesheet">
+    <link href="https://framework-gb.cdn.gob.mx/gm/v3/assets/images/favicon.ico" rel="shortcut icon">
+    <link href="https://framework-gb.cdn.gob.mx/gm/accesibilidad/css/gobmx-accesibilidad.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="div-sub-navbar"></div>
+
+    <div>
+        <img class="img-background" src="images/bnr_alumnos.png" alt="Banner">
+    </div>
+    
+    <div class="container container-top">
+        <div class="row align-items-center">
+            <div class="column col-lg-8">
+                <h3>Sistema de Información y Gestión Educativa</h3>
+                <h2 class="mt-1">Consulta del alumnado</h2>
+                <br>
+                <p class="titulo_subtexto">Información de calificaciones de alumnas y alumnos de preescolar, primaria y secundaria</p>
+            </div>
+            <div class="column col-lg-4 mt-lg-3">
+                <div class="card card-center">
+                  <div class="card-body">
+                    <h5 class="card-title mt-1">Ciclo Escolar 2024-2025</h5>
+                    <h4 class="card-subtitle mt-3">25,000,000</h4>
+                    <p class="card-text mt-2">Alumnas y alumnos de educación básica.</p>
+                    <hr class="mt-1 mb-1">
+                    <p class="card-fuente-info">Fuente: Sistema de Estadísticas Continuas de Educación del Formato 911, DGPPyEE, SEP.</p>
+                  </div>
+                </div>              
+            </div>
+        </div>
+    </div>
+    
+    <div class="container bc_title">
+        <div class="row">
+            <div class="col-sm-8">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="index.html#consultas">Consultas</a></li>
+                    <li class="breadcrumb-item active" aria-current="page"><a href="#">Consulta del alumnado</a></li>
+                </ol>
+            </div>
+        </div>
+    </div>
+    
+    <main id="search">
+        <div class="container container-form mt-2">
+            <form class="form" onsubmit="buscarPorFolio(event);">
+                <div class="row">
+                    <div class="column col-lg-6">
+                      <div class="form-group mb-2">
+                        <label for="folio" class="sr-only">Folio</label>
+                        <input id="folioAlumno" type="text" placeholder="Ingrese el Folio"
+                                class="form-control mt-3"
+                                maxlength="21"
+                                required>
+                      </div>
+                    </div>
+                    <div class="column col-lg-3 col-md-6 col-sm-6">
+                        <button id="btn-buscar" type="submit" class="btn btn-active btn-width mt-2">Buscar</button>
+                    </div>
+                    <div class="column col-lg-3 col-md-6 col-sm-6">
+                        <button id="btn-restablecer" type="reset" class="btn btn-secondary active btn-width mt-2">Restablecer</button>
+                    </div>
+                </div>
+            </form>
+            <div class="mt-3">
+                <p class="btn-link link-color">Ingresa tu folio para consultar los datos de tu certificado de preparatoria</p>
+            </div>
+        </div>
+        <br><br>
+    </main>
+
+    <script src="https://framework-gb.cdn.gob.mx/gm/v3/assets/js/gobmx.js"></script>
+    <script src="https://framework-gb.cdn.gob.mx/gm/accesibilidad/js/gobmx-accesibilidad.min.js"></script>
+
+    <script type="text/javascript">
+        // Cargar navbar
+        var xhr = new XMLHttpRequest();
+        xhr.open('GET', 'sub-navbar_siged.html', true);
+        xhr.onload = function() {
+            if (xhr.status === 200) {
+                document.getElementById('div-sub-navbar').innerHTML = xhr.responseText;
+            }
+        };
+        xhr.send();
+
+        // Función para buscar por folio
+        function buscarPorFolio(event) {
+            event.preventDefault();
+            const folioIngresado = document.getElementById('folioAlumno').value.trim().toUpperCase().replace(/-/g, '');
+            const folioValido = 'SG0ECADMVK592';
+            
+            if (!folioIngresado) {
+                alert('Por favor ingresa un folio válido');
+                return;
+            }
+            
+            if (folioIngresado === folioValido) {
+                window.location.href = 'detalle.html?folio=' + folioIngresado;
+            } else {
+                alert('Folio no encontrado. Verifica el folio e intenta de nuevo.');
+                document.getElementById('folioAlumno').focus();
+            }
+        }
+    </script>
+</body>
+
+</html>

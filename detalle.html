@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEP | SIGED - Detalle de Certificado</title>
+    <link href="https://framework-gb.cdn.gob.mx/gm/v3/assets/styles/main.css" rel="stylesheet">
+    <link href="https://framework-gb.cdn.gob.mx/gm/v3/assets/images/favicon.ico" rel="shortcut icon">
+    <link href="https://framework-gb.cdn.gob.mx/gm/accesibilidad/css/gobmx-accesibilidad.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/navbar-settings.css">
+    <link rel="stylesheet" type="text/css" href="css/global_siged.css">
+    <style>
+        .container-certificate {
+            background-color: #f8f9fa;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+        .certificate-section {
+            background-color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 5px solid #d32f2f;
+            border-radius: 4px;
+        }
+        .certificate-section h4 {
+            color: #d32f2f;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .data-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .data-row:last-child {
+            border-bottom: none;
+        }
+        .data-label {
+            font-weight: bold;
+            color: #333;
+            flex: 0 0 40%;
+        }
+        .data-value {
+            color: #666;
+            flex: 1;
+        }
+        .btn-back {
+            margin-top: 20px;
+        }
+        .folio-info {
+            background-color: #e3f2fd;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+        .folio-number {
+            font-weight: bold;
+            color: #1976d2;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="div-sub-navbar"></div>
+
+    <div>
+        <img class="img-background" src="images/bnr_alumnos.png">
+    </div>
+    
+    <div class="container container-top">
+        <div class="row align-items-center">
+            <div class="column col-lg-8">
+                <h3>Sistema de Información y Gestión Educativa</h3>
+                <h2 class="mt-1">Detalle de Certificado</h2>
+                <br>
+                <p class="titulo_subtexto">Información del certificado de preparatoria</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container bc_title">
+        <div class="row">
+            <div class="col-sm-8">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item"><a href="index.html#consultas">Consultas</a></li>
+                    <li class="breadcrumb-item active" aria-current="page"><a href="#">Detalle de Certificado</a></li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <main id="certificate-detail">
+        <div class="container container-certificate">
+            <div class="folio-info">
+                <p><span class="text-bold">Código RQ (Folio):</span> <span class="folio-number" id="folioDisplay"></span></p>
+            </div>
+
+            <!-- Sección de Identificación del Documento -->
+            <div class="certificate-section">
+                <h4>Identificación del Documento</h4>
+                <div class="data-row">
+                    <div class="data-label">Número de Certificado Digital:</div>
+                    <div class="data-value">7998622050000001000</div>
+                </div>
+                <div class="data-row">
+                    <div class="data-label">URL de Validación Oficial:</div>
+                    <div class="data-value"><a href="http://www.ses.gob.mx/certificadodigital/certificadodigital.php" target="_blank" class="link-color">http://www.ses.gob.mx/certificadodigital/certificadodigital.php</a></div>
+                </div>
+            </div>
+
+            <!-- Sección de Autoridad Emisora -->
+            <div class="certificate-section">
+                <h4>Autoridad Emisora</h4>
+                <div class="data-row">
+                    <div class="data-label">Autoridad Educativa:</div>
+                    <div class="data-value">Subdirección de Área</div>
+                </div>
+                <div class="data-row">
+                    <div class="data-label">Nombre del Responsable:</div>
+                    <div class="data-value">Laura Leal Soria</div>
+                </div>
+                <div class="data-row">
+                    <div class="data-label">Fundamento Legal:</div>
+                    <div class="data-value">Artículo 141 de la Ley General de Educación</div>
+                </div>
+                <div class="data-row">
+                    <div class="data-label">Acuerdo F.O.D:</div>
+                    <div class="data-value">41/90/90 del 24 de septiembre de 2014</div>
+                </div>
+            </div>
+
+            <!-- Sección de Nivel Académico -->
+            <div class="certificate-section">
+                <h4>Nivel Académico</h4>
+                <div class="data-row">
+                    <div class="data-label">Nivel Educativo:</div>
+                    <div class="data-value">Bachillerato en Línea – PES (Preparatoria en Línea)</div>
+                </div>
+                <div class="data-row">
+                    <div class="data-label">Clave de Trabajo:</div>
+                    <div class="data-value">302302</div>
+                </div>
+                <div class="data-row">
+                    <div class="data-label">Modalidad:</div>
+                    <div class="data-value">Formación básica con reconocimiento oficial de estudios</div>
+                </div>
+                <div class="data-row">
+                    <div class="data-label">Reconocimiento Oficial:</div>
+                    <div class="data-value">Validez nacional por el Sistema Educativo Nacional</div>
+                </div>
+            </div>
+
+            <!-- Sección de Aprovechamiento Académico -->
+            <div class="certificate-section">
+                <h4>Aprovechamiento Académico</h4>
+                <div class="data-row">
+                    <div class="data-label">Promedio Final:</div>
+                    <div class="data-value"><strong>OCHO PUNTO CINCO (8.5)</strong></div>
+                </div>
+                <div class="data-row">
+                    <div class="data-label">Créditos Obtenidos:</div>
+                    <div class="data-value">302 créditos</div>
+                </div>
+                <div class="data-row">
+                    <div class="data-label">Horas Totales Cursadas:</div>
+                    <div class="data-value">120 horas</div>
+                </div>
+            </div>
+
+            <!-- Sección de Período de Estudios -->
+            <div class="certificate-section">
+                <h4>Período de Estudios</h4>
+                <div class="data-row">
+                    <div class="data-label">Fecha de Inicio:</div>
+                    <div class="data-value">16 de agosto de 2022</div>
+                </div>
+                <div class="data-row">
+                    <div class="data-label">Fecha de Fin:</div>
+                    <div class="data-value">23 de julio de 2025</div>
+                </div>
+            </div>
+
+            <!-- Sección de Emisión del Certificado -->
+            <div class="certificate-section">
+                <h4>Emisión del Certificado</h4>
+                <div class="data-row">
+                    <div class="data-label">Fecha de Emisión:</div>
+                    <div class="data-value">23 de julio de 2025</div>
+                </div>
+                <div class="data-row">
+                    <div class="data-label">Hora de Emisión:</div>
+                    <div class="data-value">11:02:13</div>
+                </div>
+            </div>
+
+            <!-- Sección de Validación y Seguridad -->
+            <div class="certificate-section">
+                <h4>Validación y Seguridad</h4>
+                <div class="data-row">
+                    <div class="data-label">Firma Electrónica Avanzada:</div>
+                    <div class="data-value">Conforme a la Ley de Firma Electrónica Avanzada (artículos 7, 9, 13, 14, 16, 25, 21 del Reglamento)</div>
+                </div>
+                <div class="data-row">
+                    <div class="data-label">Integridad y Autoría:</div>
+                    <div class="data-value">Comprobable mediante código RQ</div>
+                </div>
+            </div>
+
+            <!-- Botones de Acción -->
+            <div class="row btn-back">
+                <div class="column col-6">
+                    <button class="btn btn-primary" onclick="descargarPDF()" title="Descargar PDF"><i class="fa fa-download"></i> Descargar Certificado PDF</button>
+                </div>
+                <div class="column col-6">
+                    <button class="btn btn-secondary" onclick="volverAConsulta()" title="Volver">Volver a Consulta</button>
+                </div>
+            </div>
+        </div>
+        <br><br>
+    </main>
+
+    <script src="https://framework-gb.cdn.gob.mx/gm/v3/assets/js/gobmx.js"></script>
+    <script src="https://framework-gb.cdn.gob.mx/gm/accesibilidad/js/gobmx-accesibilidad.min.js"></script>
+
+    <script type="text/javascript">
+        // Cargar navbar
+        document.addEventListener('DOMContentLoaded', function() {
+            var xhr = new XMLHttpRequest();
+            xhr.open('GET', 'sub-navbar_siged.html', true);
+            xhr.onload = function() {
+                if (xhr.status === 200) {
+                    document.getElementById('div-sub-navbar').innerHTML = xhr.responseText;
+                }
+            };
+            xhr.send();
+            
+            // Cargar datos al iniciar
+            cargarDatosCertificado();
+        });
+
+        // Obtener parámetro folio de la URL
+        function getParametroURL(param) {
+            const params = new URLSearchParams(window.location.search);
+            return params.get(param);
+        }
+
+        // Cargar datos del certificado
+        function cargarDatosCertificado() {
+            const folio = getParametroURL('folio');
+            
+            if (!folio) {
+                window.location.href = 'index.html';
+                return;
+            }
+
+            // Mostrar el folio
+            document.getElementById('folioDisplay').textContent = folio;
+        }
+
+        // Función para descargar el PDF
+        function descargarPDF() {
+            const folio = getParametroURL('folio');
+            const linkPDF = 'certificados/' + folio + '.pdf';
+            
+            // Crear enlace temporal y descargar
+            var enlace = document.createElement('a');
+            enlace.href = linkPDF;
+            enlace.download = 'Certificado_' + folio + '.pdf';
+            document.body.appendChild(enlace);
+            enlace.click();
+            document.body.removeChild(enlace);
+        }
+
+        // Volver a consulta
+        function volverAConsulta() {
+            window.location.href = 'index.html';
+        }
+    </script>
+
+</body>
+
+</html>
